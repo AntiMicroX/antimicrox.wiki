@@ -1,0 +1,10 @@
+We use [Github Changelog Generator](https://github.com/github-changelog-generator/), set it up with a Github API key in environment variable.
+
+At release:
+- Open a branch/PR
+- Run `github_changelog_generator --future-release x.x.x`
+- Update version in `CMakeLists.txt`
+- Merge as `chore(release): x.x.x`
+- Create tag & release
+- Go to the Flathub repo and update [tag & commit ID](https://github.com/flathub/io.github.antimicrox.antimicrox/blob/aef50ffe961466e5c0c5b35922fa9a4d1ab103ce/io.github.antimicrox.antimicrox.yml#L24-L25)
+- After release, update RPM/DEB packages etc.
