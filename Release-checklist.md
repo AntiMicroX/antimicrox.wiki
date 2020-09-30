@@ -1,4 +1,4 @@
-We use [Github Changelog Generator](https://github.com/github-changelog-generator/), set it up with a Github API key in environment variable.
+We use [Github Changelog Generator](https://github.com/github-changelog-generator/github-changelog-generator), set it up with a Github API key in environment variable.
 
 At release:
 - Open a branch/PR
