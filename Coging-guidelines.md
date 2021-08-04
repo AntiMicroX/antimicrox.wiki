@@ -1,0 +1,21 @@
+# Coding Guidelines
+
+## Documenting
+
+Code documentation should be written using doxygen syntax.  
+It is recommended to document non-trivial methods, bigger classes (their purpose in two-three sentences) and some `hacky` solutions in code.
+
+Class comments go in front of classes, method comments in front of method definitions in cpp files [link for curious](https://stackoverflow.com/questions/355619/where-to-put-the-doxygen-comment-blocks-for-an-internal-library-in-h-or-in-cpp).
+
+## Code style
+
+Style of names:
+
+- ClassNames - `UpperCamelCase`
+- functionNames - `camelCase`
+- variable_names - `underscore_style`
+- m_class_members - `m_underscore_with_m_letter_at_the_beginning`
+
+(I know these are not respected in many pieces of antimicrox code, but it would be good to at least to try to stick to them in newer parts)
+
+Other aspects of formatting are handled by `clang-format`
