@@ -1,5 +1,3 @@
-# Coding Guidelines
-
 ## Documenting
 
 Code documentation should be written using doxygen syntax.  
