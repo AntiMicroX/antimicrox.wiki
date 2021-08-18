@@ -17,3 +17,9 @@ Style of names:
 (I know these are not respected in many pieces of antimicrox code, but it would be good to at least to try to stick to them in newer parts)
 
 Other aspects of formatting are handled by `clang-format`
+
+## Commits
+
+Every direct commit to master should describe type of commit (check https://www.conventionalcommits.org/en/v1.0.0/ for more details)
+
+Used types of commits: `fix:`, `feat:`, `build:`, `chore:`, `ci:`, `docs:`, `style:`, `refactor:`, `perf:`, `test:`
