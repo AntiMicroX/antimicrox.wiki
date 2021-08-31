@@ -23,3 +23,11 @@ Other aspects of formatting are handled by `clang-format`
 Every direct commit to master should describe type of commit (check https://www.conventionalcommits.org/en/v1.0.0/ for more details)
 
 Used types of commits: `fix:`, `feat:`, `build:`, `chore:`, `ci:`, `docs:`, `style:`, `refactor:`, `perf:`, `test:`
+
+## Code
+
+### Allocating and freeing resources
+
+It is recommended to use (and create new classes) based on QObject.  
+Preferable way of taking care about proper destroying objects is using parent objects (Parents always destroy their children in destructor).  
+Thanks to this, we can avoid messy manual way of deleting other objects in destructors. 
