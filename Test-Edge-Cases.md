@@ -6,13 +6,13 @@ Sid Meier's Civilization 5 is a heavily mouse driven game and there are many sma
 
 ## Google Chrome
 
-Although antimicro is mainly suited for playing games that don't have gamepad support, it is very important to test mouse emulation using the desktop and normal computer applications as well. The normal desktop is a major testing area since the targets are designed around the precision that is possible using a real mouse; it is really the most ideal area for testing the state of mouse emulation. Being able to land on very small targets without having to struggle or make many attempts is vital for a usable experience.
+Although antimicrox is mainly suited for playing games that don't have gamepad support, it is very important to test mouse emulation using the desktop and normal computer applications as well. The normal desktop is a major testing area since the targets are designed around the precision that is possible using a real mouse; it is really the most ideal area for testing the state of mouse emulation. Being able to land on very small targets without having to struggle or make many attempts is vital for a usable experience.
 
 Navigating various web site, particularly media streaming sites, is one way to test the state of mouse emulation. A couple of sites that are tested on a regular basis are Crunchyroll, Netflix, and YouTube.
 
 ## Painkiller
 
-Painkiller requires some very quick mouse aiming in order to be able to survive the hordes of enemies that are unleashed throughout the game. If the mouse movement is not quick enough then it becomes far more difficult in order to beat the game. Painkiller has been beaten on Trauma difficulty when using antimicro in the past; beating Painkiller on Trauma is difficult to do even when playing using a real mouse.
+Painkiller requires some very quick mouse aiming in order to be able to survive the hordes of enemies that are unleashed throughout the game. If the mouse movement is not quick enough then it becomes far more difficult in order to beat the game. Painkiller has been beaten on Trauma difficulty when using antimicrox in the past; beating Painkiller on Trauma is difficult to do even when playing using a real mouse.
 
 ## System Shock 2
 

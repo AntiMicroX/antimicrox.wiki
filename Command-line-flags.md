@@ -1,7 +1,7 @@
 The following page is the output from the help option as of version 2.20.
 
-    antimicro version 2.20
-    Usage: antimicro [options] [profile]
+    antimicrox version 2.20
+    Usage: antimicrox [options] [profile]
 
     Options:
        --tray launch program in system tray only

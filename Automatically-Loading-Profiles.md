@@ -1,16 +1,16 @@
-AntiMicro has the ability to automatically load profiles either based on what was last used or based on what the active window is. This makes life much easier for use on a multimedia machine or for those of with a lot of profiles.
+AntiMicroX has the ability to automatically load profiles either based on what was last used or based on what the active window is. This makes life much easier for use on a multimedia machine or for those of with a lot of profiles.
 
 # Loading The Last Used Profile On Startup
 
 Automatically loading the last profile on start up is simply a matter of enabling "Auto Load Last Opened Profile" under Options -> Settings -> General and clicking OK.
 
-![Snapshot of settings box illustrating enabling of auto load last profile.](https://github.com/AntiMicro/antimicro/wiki/imgs/autoload_last.png)
+![Snapshot of settings box illustrating enabling of auto load last profile.](https://github.com/AntiMicroX/antimicrox/wiki/imgs/autoload_last.png)
 
 # Loading A Profile Based On The Active Window
 
 To set up autoloading of profiles by active window, go to Options -> Settings -> Auto Profile. Here, you can specify as many recipes as you'd like. To add a new recipe, click the `Add` button, which brings up this dialog:
 
-![Example of setting up a new profile.](https://github.com/AntiMicro/antimicro/wiki/imgs/autoload_profile.png)
+![Example of setting up a new profile.](https://github.com/AntiMicroX/antimicrox/wiki/imgs/autoload_profile.png)
 
 Specify the profile to load in the "Profile" box.
 
