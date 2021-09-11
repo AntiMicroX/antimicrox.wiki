@@ -1,7 +1,6 @@
 ### General Help
 
 [Adding a New Game Controller Mapping under AntiMicroX](https://github.com/AntiMicroX/antimicrox/wiki/Adding-A-New-Game-Controller-Mapping-under-AntiMicroX)  
-[Command line flags](https://github.com/AntiMicroX/antimicrox/wiki/Command-line-flags)  
 [Mouse Settings](https://github.com/AntiMicroX/antimicrox/wiki/Mouse-Settings)  
 [Automatically Loading Profiles](https://github.com/AntiMicroX/antimicrox/wiki/Automatically-Loading-Profiles)
 
@@ -17,10 +16,10 @@
 
 ### Misc
 
-[Known Unsupported Games](https://github.com/AntiMicroX/antimicrox/wiki/Known-Unsupported-Games)  
-[Test Edge Cases](https://github.com/AntiMicroX/antimicrox/wiki/Test-Edge-Cases)  
-[Version Increment based on Game Compatibility](https://github.com/AntiMicroX/antimicrox/wiki/Version-Increment-based-on-Game-Compatibility)
+[Test Edge Cases](https://github.com/AntiMicroX/antimicrox/wiki/Test-Edge-Cases)
 
-### Development
+### Development guides
 
-[Translating antimicrox](https://github.com/AntiMicroX/antimicrox/wiki/Translating-AntiMicroX)
+[Translating antimicrox 🇬🇧🇵🇱🇩🇪](https://github.com/AntiMicroX/antimicrox/wiki/Translating-AntiMicroX)  
+[Coding guidelines](./Coding-guidelines.html)  
+[Release checklist](./Release-checklist)
