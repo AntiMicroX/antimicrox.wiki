@@ -20,6 +20,7 @@
 
 ### Development guides
 
+[Collecting logs](./Collecting-Logs)  
 [Translating antimicrox 🇬🇧🇵🇱🇩🇪](./Translating-AntiMicroX)  
 [Coding guidelines](./Coding-guidelines)  
 [Release checklist](./Release-checklist)
