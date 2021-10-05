@@ -10,8 +10,9 @@
 [Advanced Assignments](./Advanced-Assignments)  
 [Set Selection](./Set-Selection)
 
-### Workarounds
+### Workarounds and fixes for common problems🔧
 
+[Fix problems with opening uinput device file](./Open-uinput-error)  
 [Methods for Disabling Joystick Reading in Linux](./Methods-for-Disabling-Joystick-Reading-in-Linux)
 
 ### Misc
