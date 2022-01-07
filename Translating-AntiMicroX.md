@@ -71,3 +71,7 @@ Suppose that we are under the **project root folder** at the beginning of **each
 ### References
 
 [Qt Linguist Manual](http://doc.qt.io/qt-5/qtlinguist-index.html)
+
+Note
+
+If a red exclamation mark appears in the translation field, it means that your translation does not end with the same sign as the original content. Try to place commas or dots in appropriate places and often save your progress.
