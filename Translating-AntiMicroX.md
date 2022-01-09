@@ -18,7 +18,15 @@ Below is an overview of the translation process:
 
 ### Preparation
 
-As translators, we need to install Qt Linguist. It contains a GUI application for translation, as well as some command-line tools such as `lupdate` and `lrelease`. On Arch Linux, I can install it through the `qt5-tools` package. You might need to look for similar packages or the official Qt installer on your distribution or platform. Both Qt 4 and Qt 5 should work with antimicrox.
+As translators, we need to install Qt Linguist. It contains a GUI application for translation, as well as some command-line tools such as `lupdate` and `lrelease`. On Arch Linux, I can install it with ackage with QT tools.
+
+Package containing linguist:
+
+ - `qt5-tools` - Arch. 
+ - `qt5-tools-devel` - Solus
+ - `qttools5-dev-tools` - Debian/Ubuntu
+
+You might need to look for similar packages or the official Qt installer on your distribution or platform. Both Qt 4 and Qt 5 should work with antimicrox.
 
 ### Workflow
 
