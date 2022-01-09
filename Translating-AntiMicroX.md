@@ -22,13 +22,32 @@ As translators, we need to install Qt Linguist. It contains a GUI application fo
 
 Package containing linguist:
 
- - `qt5-tools` - Arch. 
- - `qt5-tools-devel` - Solus
- - `qttools5-dev-tools` - Debian/Ubuntu
+- `qt5-tools` - Arch.
+- `qt5-tools-devel` - Solus
+- `qttools5-dev-tools` - Debian/Ubuntu
 
 You might need to look for similar packages or the official Qt installer on your distribution or platform. Both Qt 4 and Qt 5 should work with antimicrox.
 
 ### Workflow
+
+#### Simpler way (only updating text in ts files)
+
+1. Download repository `Green button CODE -> download ZIP`.
+2. Open directory `share/antimicrox/translations`
+3. Open selected file with QT Linguist.  
+   You should see:  
+   ![linguist](./imgs/qt-linguist.png)
+
+In this program you should find all sentences marked with ❓ and translate them. After translating you should mark them with check mark ✅.  
+During translation you should focus firstly in views linked with GUI (not with code) elements like this:
+
+![gui](./imgs/qt-linguist-gui-element.png)
+
+You should see some kind of window on the right side.
+
+4. Submit updated `.ts` file (either send it in comment in GitHub issue or as a Pull Request to repository).
+
+#### Advanced way (with updating and building antimicrox for testing purposes)
 
 Take Simplified Chinese translation (zh_CN) on Linux as an example. Choose the language file according to your language. Please let us know if you want to add a new language.
 
