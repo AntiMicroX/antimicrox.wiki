@@ -9,8 +9,9 @@ Please check that you have permission to write to the device
 
 This is usually caused by lack of udev rule for AntiMicroX.
 
-There may be 2 reasons of this:
+There may be 3 reasons of this:
 
+- Device settings are not applied yet. (I recommend restarting PC after installation)
 - You are using version older than `3.1.7` - in this case just update AntiMicroX to the latest version.
 - You installed Flatpak or AppImage version - in case of these packages udev rule can't be added by package and you have to do it by yourself (instruction below).
 
