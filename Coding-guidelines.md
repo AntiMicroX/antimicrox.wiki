@@ -16,7 +16,8 @@ Style of names:
 
 (I know these are not respected in many pieces of antimicrox code, but it would be good to at least to try to stick to them in newer parts)
 
-Other aspects of formatting are handled by `clang-format`
+Other aspects of formatting are handled by `clang-format`.   
+I recommend integrating autoformatter with IDE and enabling option `format on save` (to avoid followup commits fixing formatting).
 
 ## Commits
 
