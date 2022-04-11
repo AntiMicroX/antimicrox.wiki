@@ -25,6 +25,8 @@ Every direct commit to master should describe type of commit (check https://www.
 
 Used types of commits: `fix:`, `feat:`, `build:`, `chore:`, `ci:`, `docs:`, `style:`, `refactor:`, `perf:`, `test:`
 
+During implementation of bigger change consisting of multiple commits you don't have to describe them (only merge commit should, but I will handle this during merge).
+
 ## Code
 
 ### Allocating and freeing resources
