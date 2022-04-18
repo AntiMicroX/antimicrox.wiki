@@ -2,6 +2,8 @@
 
 Translation process is handled via [Weblate](https://weblate.org/).
 
+For proper integration with git (marking translations you did in commits) you should log in there with GitHub.
+
 Translation status
 
 <a href="https://hosted.weblate.org/engage/antimicrox/">
