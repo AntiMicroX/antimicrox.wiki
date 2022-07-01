@@ -5,6 +5,9 @@ It is recommended to document non-trivial methods, bigger classes (their purpose
 
 Class comments go in front of classes, method comments in front of method definitions in cpp files [link for curious](https://stackoverflow.com/questions/355619/where-to-put-the-doxygen-comment-blocks-for-an-internal-library-in-h-or-in-cpp).
 
+These comments are later used for building doxygen docummentation, which is hosted here: [antimicrox.github.io/doxygen/  ](https://antimicrox.github.io/doxygen/)  
+You can also [build it by yourself](https://github.com/AntiMicroX/antimicrox/blob/master/BUILDING.md#build-options-for-cmake) if you want to have the latest changes included
+
 ## Code style
 
 Style of names:
