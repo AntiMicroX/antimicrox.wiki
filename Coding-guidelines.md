@@ -35,5 +35,5 @@ During implementation of bigger change consisting of multiple commits you don't 
 ### Allocating and freeing resources
 
 It is recommended to use (and create new classes) based on QObject.  
-Preferable way of taking care about proper destroying objects is using parent objects (Parents always destroy their children in destructor).  
+Preferable way of taking care about proper destroying objects is using parent objects (Parents always destroy their children in destructor). [Object trees](https://doc.qt.io/qt-5/objecttrees.html)  
 Thanks to this, we can avoid messy manual way of deleting other objects in destructors. 
