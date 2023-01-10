@@ -48,11 +48,14 @@ Now everything should work fine.
 
 <details>
   <summary>My gamepad/joystick/device is not detected</summary>
-  In this case you should firstly check whether this controller is detected by other apps.
+<br>
+  In this case, you should first check whether this controller is detected by other, similar apps.
 <br>
 On Linux :penguin:  you can check qjoypad or jstest-gtx, but the recommended one is sdl2-jstest and controllermap (from sdl2).
-
-On Windows you can use system utilities or steam
+<br>
+On Windows you can use system utilities, Steam, or an application called SDL2 Gamepad Tool (recommended one).
+<br>
+If these apps detect your controller correctly, you can open a bug report for AntiMicroX.
 </details>
 
 [Methods for Disabling Joystick Reading in Linux](./Methods-for-Disabling-Joystick-Reading-in-Linux)
