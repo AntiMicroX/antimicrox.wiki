@@ -7,7 +7,7 @@ There are 2 ways of collection logs
 Just run antimicrox with flags describing log level and target filename.
 
 ```bash
-antimicrox --log-level debug --log-file /my/path/to/amtimicrox.log
+antimicrox --log-level debug --log-file /my/path/to/antimicrox.log
 ```
 
 ## Using GUI
