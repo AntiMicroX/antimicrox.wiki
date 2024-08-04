@@ -27,3 +27,5 @@ sudo wget https://raw.githubusercontent.com/AntiMicroX/antimicrox/master/other/6
 ...and reboot your PC.
 
 Now everything should work fine.
+
+**Note** - sometimes it may be not possible to create this directory because the `/usr/lib` folder may be read-only ([on Fedora Silverblue for example](https://github.com/AntiMicroX/antimicrox/discussions/966)). Instead create the file in `/usr/local/lib/udev/rules.d`
