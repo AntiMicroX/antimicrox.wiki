@@ -2,7 +2,9 @@ Since AntiMicroX version 2.0, the program takes advantage of the SDL Game Contro
 
 There are a number of controllers that are natively supported by the API. The most common controllers that are supported are the Xbox 360, PS3, Logitech F710, and the Logitech F310. The controllers that are supported will vary depending on the platform that SDL is running on but those controllers have mappings that will work on any major supported platform. For more technical details, you can check out the header file that contains the mappings for supported controllers.
 
-http://hg.libsdl.org/SDL/file/tip/src/joystick/SDL_gamecontrollerdb.h
+https://github.com/libsdl-org/SDL/blob/SDL2/src/joystick/SDL_gamecontrollerdb.h
+
+Moreover AntiMicroX uses some additional mappings from [SDL_GameControllerDB](https://github.com/mdqinc/SDL_GameControllerDB)
 
 In order to use a controller that is not supported directly by SDL 2, you will have to map your controller in AntiMicroX so that you will be able to use and create universal Game Controller profiles. Firstly, open the tab for the controller that you would like to map. After that, open the Options menu in the main menubar and then click on Game Controller Mapping.
 
