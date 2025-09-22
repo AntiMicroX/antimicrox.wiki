@@ -29,3 +29,10 @@ sudo wget https://raw.githubusercontent.com/AntiMicroX/antimicrox/master/other/6
 Now everything should work fine.
 
 **Note** - sometimes it may be not possible to create this directory because the `/usr/lib` folder may be read-only ([on Fedora Silverblue for example](https://github.com/AntiMicroX/antimicrox/discussions/966)). Instead create the file in `/usr/local/lib/udev/rules.d`
+
+## (Re-)load kernel module uinput
+Another possibility is, that the kernel module is not loaded. You can load the module by running this command (as root):
+```bash
+modprobe uinput
+```
+See also [this comment here](https://github.com/AntiMicroX/antimicrox/issues/373#issuecomment-1288947633).
