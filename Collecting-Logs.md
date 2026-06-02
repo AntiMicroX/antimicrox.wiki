@@ -19,3 +19,5 @@ Just go to `Settings->Advanced` and select log level and target path.
 Press `Ok` and restart app.
 
 After collecting logs you can disable logging by selecting `NONE` as log level.
+
+Before sending bigger log files (>1MB) it is recommend to compress them into `.zip` or `.rar` format
