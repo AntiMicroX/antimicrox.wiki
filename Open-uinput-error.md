@@ -20,15 +20,14 @@ There may be 3 reasons of this:
 You just have do download missing file describing uinput rule
 
 ```bash
-cd /usr/lib/udev/rules.d/
+sudo mkdir -p /etc/udev/rules.d
+cd /etc/udev/rules.d
 sudo wget https://raw.githubusercontent.com/AntiMicroX/antimicrox/master/other/60-antimicrox-uinput.rules
+sudo udevadm control --reload-rules && sudo udevadm trigger
 ```
 
-...and reboot your PC.
+Now everything should work fine (you can also reboot to be sure).
 
-Now everything should work fine.
-
-**Note** - sometimes it may be not possible to create this directory because the `/usr/lib` folder may be read-only ([on Fedora Silverblue for example](https://github.com/AntiMicroX/antimicrox/discussions/966)). Instead create the file in `/usr/local/lib/udev/rules.d`
 
 ## (Re-)load kernel module uinput
 Another possibility is, that the kernel module is not loaded. You can load the module by running this command (as root):
